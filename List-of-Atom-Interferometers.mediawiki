@@ -1,4 +1,3 @@
-#Interferometers
 {| class="wikitable"
 |+ Stationary Interferometers
 |-
