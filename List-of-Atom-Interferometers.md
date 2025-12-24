@@ -1,3 +1,0 @@
-#Stationary Interferometers
-
-#Mobile Interferometers

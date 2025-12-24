@@ -1,0 +1,18 @@
+#Interferometers
+{| class="wikitable"
+|+ Stationary Interferometers
+|-
+! Name !! Organization !! Steward !! Latitude !! Longitude !! AIOSP !! XML
+|-
+| Unnamed || UC Berkeley || Unknown || Unknown || Unknown || No || Unavailable
+|-
+| Unnamed || MIT || David E. Pritchard || || Unknown || Unknown || No || XML
+|}
+***
+{| class="wikitable"
+|+ Mobile Interferometers
+|-
+! Name !! Organization !! Steward !! AIOSP !! XML
+|-
+| Unnamed || UC Berkeley || Xuejian Wu || No || Unavailable
+|}
